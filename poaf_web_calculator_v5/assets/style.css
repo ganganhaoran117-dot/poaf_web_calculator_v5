@@ -1,0 +1,297 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap");
+
+.stApp {
+    background: linear-gradient(180deg, #f6fbff 0%, #eef6ff 100%);
+    color: #172033;
+    font-family: "Inter", Arial, sans-serif;
+}
+
+.block-container {
+    max-width: 1180px;
+    padding-top: 0.05rem;
+    padding-bottom: 2rem;
+}
+
+div[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.hero {
+    background: linear-gradient(135deg, #064083 0%, #018ed1 100%);
+    border-radius: 0 0 8px 8px;
+    color: white;
+    min-height: 134px;
+    padding: 12px 28px 18px 28px;
+    margin: 0 0 10px 0;
+    box-shadow: 0 16px 38px rgba(22, 100, 170, 0.20);
+}
+
+.hero-kicker {
+    font-size: 0.72rem;
+    font-weight: 900;
+    letter-spacing: 0.18em;
+    line-height: 1;
+    opacity: 0.95;
+    margin-bottom: 14px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 2.25rem;
+    line-height: 1.05;
+    letter-spacing: 0;
+    margin: 0 0 12px 0;
+    font-weight: 900;
+}
+
+.hero p {
+    color: #e8f6ff;
+    max-width: 720px;
+    font-size: 0.92rem;
+    line-height: 1.35;
+    margin: 0;
+    font-weight: 700;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid #d7e3f1 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 14px 34px rgba(31, 70, 120, 0.07);
+}
+
+.main-card-marker {
+    height: 0;
+    overflow: hidden;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.patient-card-marker),
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.result-card-marker) {
+    height: 620px;
+    min-height: 620px;
+    overflow: hidden;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.patient-card-marker) > div,
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.result-card-marker) > div {
+    height: 100%;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.result-card-marker) div[data-testid="stVerticalBlock"] {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:has(.result-card-marker) div[data-testid="stElementContainer"]:has(.interpretation-card) {
+    margin-top: auto;
+}
+
+.panel-title {
+    color: #172033;
+    font-size: 1rem;
+    font-weight: 900;
+    margin: 2px 0 10px 0;
+}
+
+.section-kicker {
+    color: #607086;
+    font-size: 0.82rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    margin: 2px 0 4px 0;
+}
+
+div[data-testid="stForm"] {
+    border: 0;
+}
+
+div[data-testid="stNumberInput"],
+div[data-testid="stSelectbox"] {
+    margin-bottom: 7px;
+}
+
+div[data-testid="stNumberInput"] label,
+div[data-testid="stSelectbox"] label {
+    color: #697a92 !important;
+    font-size: 0.76rem !important;
+    font-weight: 800 !important;
+    padding-bottom: 2px;
+    line-height: 1.22 !important;
+}
+
+div[data-testid="stNumberInput"] input {
+    min-height: 38px;
+    border: 0 !important;
+    border-radius: 8px !important;
+    background: #eef1f4 !important;
+    color: #263246 !important;
+    text-align: center;
+    font-weight: 900;
+    box-shadow: none !important;
+}
+
+div[data-testid="stNumberInput"] button {
+    border: 0 !important;
+    background: #eef1f4 !important;
+    color: #111827 !important;
+    box-shadow: none !important;
+}
+
+div[data-baseweb="select"] > div {
+    min-height: 38px;
+    border: 0 !important;
+    border-radius: 8px !important;
+    background: #eef1f4 !important;
+    color: #263246 !important;
+    box-shadow: none !important;
+}
+
+div[data-baseweb="select"] span {
+    color: #263246 !important;
+    font-weight: 800;
+}
+
+.stButton > button {
+    min-height: 40px;
+    margin-top: 6px;
+    border: 0;
+    border-radius: 8px;
+    background: #ff454b;
+    color: white;
+    font-weight: 900;
+    box-shadow: 0 10px 22px rgba(255, 69, 75, 0.18);
+}
+
+.stButton > button:hover {
+    background: #f6363d;
+    color: white;
+    border: 0;
+}
+
+.risk-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 2px;
+}
+
+.risk-big {
+    font-size: 3.9rem;
+    line-height: 0.9;
+    font-weight: 900;
+    letter-spacing: 0;
+}
+
+.risk-big span {
+    font-size: 1.3rem;
+    margin-left: 6px;
+}
+
+.risk-badge {
+    color: white;
+    min-width: 130px;
+    text-align: center;
+    border-radius: 999px;
+    padding: 12px 20px;
+    font-weight: 900;
+    margin-top: 14px;
+    box-shadow: 0 12px 22px rgba(16, 185, 129, 0.18);
+}
+
+.interpretation-card {
+    background: #ffffff;
+    border: 1px solid #dce6f2;
+    border-left: 6px solid #1684d8;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-top: 0;
+    min-height: 152px;
+    box-shadow: 0 12px 28px rgba(31, 70, 120, 0.08);
+}
+
+.interpretation-card strong {
+    display: block;
+    color: #152033;
+    font-size: 1.05rem;
+    font-weight: 900;
+    margin-bottom: 7px;
+}
+
+.interpretation-card p {
+    color: #35465d;
+    font-size: 0.88rem;
+    line-height: 1.42;
+    margin: 0 0 8px 0;
+    font-weight: 700;
+}
+
+.interpretation-card small {
+    color: #7a8aa0;
+    font-weight: 800;
+}
+
+.section-note {
+    background: #ffffff;
+    border: 1px solid #dce6f2;
+    border-left: 4px solid #1684d8;
+    border-radius: 8px;
+    padding: 12px 16px;
+    color: #53657a;
+    margin-bottom: 12px;
+}
+
+.shap-anchor {
+    height: 8px;
+}
+
+div[data-testid="stDataFrame"] {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+div[data-testid="stExpander"] {
+    background: rgba(255, 255, 255, 0.82);
+    border: 1px solid #dce6f2;
+    border-radius: 8px;
+    box-shadow: 0 12px 28px rgba(31, 70, 120, 0.06);
+}
+
+footer {
+    color: #7a8aa0;
+    font-size: 0.86rem;
+    text-align: center;
+    margin-top: 28px;
+}
+
+@media (max-width: 900px) {
+    .hero {
+        padding: 18px 22px 22px 22px;
+    }
+
+    .hero h1 {
+        font-size: 1.9rem;
+    }
+
+    .risk-big {
+        font-size: 3rem;
+    }
+
+    .risk-header-row {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .risk-badge {
+        margin-top: 0;
+        min-width: 120px;
+    }
+
+    div[data-testid="stVerticalBlockBorderWrapper"]:has(.patient-card-marker),
+    div[data-testid="stVerticalBlockBorderWrapper"]:has(.result-card-marker) {
+        height: auto;
+        min-height: 0;
+        overflow: visible;
+    }
+}

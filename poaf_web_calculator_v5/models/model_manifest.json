@@ -1,0 +1,32 @@
+{
+  "target": "New_Onset_AF",
+  "data_dir": "C:\\Users\\Administrator\\Desktop\\POAF\\real0514",
+  "train_file": "C:\\Users\\Administrator\\Desktop\\POAF\\real0514\\train.csv",
+  "external_file": "C:\\Users\\Administrator\\Desktop\\POAF\\real0514\\external.csv",
+  "temporal_file": "C:\\Users\\Administrator\\Desktop\\POAF\\real0514\\temporal.csv",
+  "selected_features": [
+    "GFR",
+    "COPD",
+    "CPB_Time_min",
+    "SII",
+    "Age",
+    "Acute_Heart_Failure",
+    "Intraoperative_Transfusion",
+    "LAD",
+    "PT_Activity_Percent",
+    "MVR"
+  ],
+  "best_model_name": "XGB",
+  "internal_composite_best_model_name": "SVM",
+  "final_model_selection_reason": "pre_specified_xgb_for_reporting",
+  "final_threshold": 0.2733032825337701,
+  "output_dir": "C:\\Users\\Administrator\\Desktop\\POAF\\outputs\\formal",
+  "table_dir": "C:\\Users\\Administrator\\Desktop\\POAF\\outputs\\formal\\tables",
+  "figure_dir": "C:\\Users\\Administrator\\Desktop\\POAF\\outputs\\formal\\figures",
+  "model_dir": "C:\\Users\\Administrator\\Desktop\\POAF\\outputs\\formal\\models",
+  "random_state": 42,
+  "cv_folds": 10,
+  "calibration_cv": 5,
+  "calibration_method": "sigmoid",
+  "validation_rule": "External and temporal datasets were not used for feature selection, tuning, model selection, or threshold selection."
+}

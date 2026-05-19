@@ -1,0 +1,21 @@
+{
+  "model_source": "C:/Users/ganhaoran/Desktop/formal(1)/formal/models/final_selected_calibrated_model_bundle.joblib",
+  "web_model_file": "models/best_model.pkl",
+  "target": "New_Onset_AF",
+  "final_algorithm": "XGB",
+  "probability_calibration": "single-variable LogisticRegression fitted on training model scores",
+  "final_threshold": 0.2733032825337701,
+  "selected_features": [
+    "GFR",
+    "COPD",
+    "CPB_Time_min",
+    "SII",
+    "Age",
+    "Acute_Heart_Failure",
+    "Intraoperative_Transfusion",
+    "LAD",
+    "PT_Activity_Percent",
+    "MVR"
+  ],
+  "validation_rule": "External and temporal datasets were not used for feature selection, tuning, model selection, or threshold selection."
+}

@@ -1,0 +1,475 @@
+{
+  "ordinal_cols": [],
+  "binary_cols": [
+    "Gender",
+    "Smoking_History",
+    "Diabetes",
+    "Insulin_Use",
+    "Hypertension",
+    "Hyperlipidemia",
+    "Preop_Dialysis",
+    "Peripheral_Arterial_Disease",
+    "COPD",
+    "Carotid_Stenosis",
+    "Stroke_History",
+    "Myocardial_Infarction_History",
+    "Acute_Heart_Failure",
+    "NYHA_Class_2",
+    "NYHA_Class_3",
+    "NYHA_Class_4",
+    "Preop_Critical_State",
+    "Infective_Endocarditis",
+    "PCI_CABG_History",
+    "Valve_Surgery_History",
+    "Pericardial_Effusion",
+    "Aortic_Regurgitation",
+    "Aortic_Stenosis",
+    "Mitral_Regurgitation",
+    "Mitral_Stenosis",
+    "Tricuspid_Regurgitation",
+    "Tricuspid_Stenosis",
+    "Preop_Beta_Blocker",
+    "Preop_IV_Catecholamines",
+    "Preop_IV_Nitrates",
+    "Antiplatelet_Drugs",
+    "Anticoagulants",
+    "Surgical_Status",
+    "Median_Sternotomy",
+    "Second_Clamp",
+    "Second_CPB",
+    "IABP_ECMO",
+    "Intraoperative_Transfusion",
+    "AVR",
+    "Aortic_Annulus_Enlargement",
+    "Valve_Repair",
+    "MVR",
+    "Mitral_Valve_Repair",
+    "TVR",
+    "Tricuspid_Valve_Repair"
+  ],
+  "continuous_cols": [
+    "Age",
+    "Height",
+    "Weight",
+    "BMI",
+    "Operation_Duration",
+    "Aortic_Clamp_Time_min",
+    "CPB_Time_min",
+    "Lowest_Nasopharyngeal_Temperature",
+    "Lowest_Bladder_Temperature",
+    "PRBC_U",
+    "FFP_ml",
+    "Platelets_ml",
+    "HbA1c",
+    "ALT",
+    "AST",
+    "CK",
+    "LDH",
+    "Total_Protein",
+    "Albumin",
+    "Globulin",
+    "Albumin_Globulin_Ratio",
+    "GGT",
+    "ALP",
+    "Total_Bilirubin",
+    "Direct_Bilirubin",
+    "Indirect_Bilirubin",
+    "Alpha_HBDH",
+    "Total_Bile_Acids",
+    "Urea",
+    "Creatinine_umol_L",
+    "Glucose",
+    "Uric_Acid",
+    "Potassium",
+    "Sodium",
+    "Chloride",
+    "Calcium",
+    "Phosphorus",
+    "Total_Cholesterol",
+    "Triglycerides",
+    "HDL_C",
+    "LDL_C",
+    "Apolipoprotein_A1",
+    "Apolipoprotein_B",
+    "Lipoprotein_a",
+    "Lp_PLA2",
+    "GFR",
+    "WBC",
+    "Lymphocyte_Percentage",
+    "Monocyte_Percentage",
+    "Neutrophil_Percentage",
+    "Eosinophil_Percentage",
+    "Basophil_Percentage",
+    "Lymphocyte_Count",
+    "Monocyte_Count",
+    "Neutrophil_Count",
+    "Basophil_Count",
+    "Eosinophil_Count",
+    "Hemoglobin",
+    "RBC",
+    "Hematocrit",
+    "MCV",
+    "MCH",
+    "MCHC",
+    "RDW",
+    "Platelet_Count",
+    "MPV",
+    "P_LCR",
+    "PDW",
+    "PCT",
+    "INR",
+    "PT_Activity_Percent",
+    "APTT",
+    "Fibrinogen",
+    "APTT_Ratio",
+    "TT",
+    "TT_Ratio",
+    "D_Dimer",
+    "PT",
+    "T3",
+    "T4",
+    "TSH",
+    "FT3",
+    "FT4",
+    "LVEF",
+    "LVESD",
+    "LVEDD",
+    "Aortic_Root_Diameter_mm",
+    "LAD",
+    "NLR",
+    "PLR",
+    "MLR",
+    "SII",
+    "PNI",
+    "TyG",
+    "TyG-BMI",
+    "ApoB/ApoA1"
+  ],
+  "ordinal_levels": {},
+  "binary_maps": {
+    "Gender": {
+      "1": 0,
+      "2": 1
+    },
+    "Smoking_History": {
+      "0": 0,
+      "1": 1
+    },
+    "Diabetes": {
+      "0": 0,
+      "1": 1
+    },
+    "Insulin_Use": {
+      "0": 0,
+      "1": 1
+    },
+    "Hypertension": {
+      "0": 0,
+      "1": 1
+    },
+    "Hyperlipidemia": {
+      "0": 0,
+      "1": 1
+    },
+    "Preop_Dialysis": {
+      "0": 0,
+      "1": 1
+    },
+    "Peripheral_Arterial_Disease": {
+      "0": 0,
+      "1": 1
+    },
+    "COPD": {
+      "0": 0,
+      "1": 1
+    },
+    "Carotid_Stenosis": {
+      "0": 0,
+      "1": 1
+    },
+    "Stroke_History": {
+      "0": 0,
+      "1": 1
+    },
+    "Myocardial_Infarction_History": {
+      "0": 0,
+      "1": 1
+    },
+    "Acute_Heart_Failure": {
+      "0": 0,
+      "1": 1
+    },
+    "NYHA_Class_2": {
+      "0": 0,
+      "1": 1
+    },
+    "NYHA_Class_3": {
+      "0": 0,
+      "1": 1
+    },
+    "NYHA_Class_4": {
+      "0": 0,
+      "1": 1
+    },
+    "Preop_Critical_State": {
+      "0": 0,
+      "1": 1
+    },
+    "Infective_Endocarditis": {
+      "0": 0,
+      "1": 1
+    },
+    "PCI_CABG_History": {
+      "0": 0,
+      "1": 1
+    },
+    "Valve_Surgery_History": {
+      "0": 0,
+      "1": 1
+    },
+    "Pericardial_Effusion": {
+      "0": 0,
+      "1": 1
+    },
+    "Aortic_Regurgitation": {
+      "0": 0,
+      "1": 1
+    },
+    "Aortic_Stenosis": {
+      "0": 0,
+      "1": 1
+    },
+    "Mitral_Regurgitation": {
+      "0": 0,
+      "1": 1
+    },
+    "Mitral_Stenosis": {
+      "0": 0,
+      "1": 1
+    },
+    "Tricuspid_Regurgitation": {
+      "0": 0,
+      "1": 1
+    },
+    "Tricuspid_Stenosis": {
+      "0": 0,
+      "1": 1
+    },
+    "Preop_Beta_Blocker": {
+      "0": 0,
+      "1": 1
+    },
+    "Preop_IV_Catecholamines": {
+      "0": 0,
+      "1": 1
+    },
+    "Preop_IV_Nitrates": {
+      "0": 0,
+      "1": 1
+    },
+    "Antiplatelet_Drugs": {
+      "0": 0,
+      "1": 1
+    },
+    "Anticoagulants": {
+      "0": 0,
+      "1": 1
+    },
+    "Surgical_Status": {
+      "0": 0,
+      "1": 1
+    },
+    "Median_Sternotomy": {
+      "0": 0,
+      "1": 1
+    },
+    "Second_Clamp": {
+      "0": 0,
+      "1": 1
+    },
+    "Second_CPB": {
+      "0": 0,
+      "1": 1
+    },
+    "IABP_ECMO": {
+      "0": 0,
+      "1": 1
+    },
+    "Intraoperative_Transfusion": {
+      "0": 0,
+      "1": 1
+    },
+    "AVR": {
+      "0": 0,
+      "1": 1
+    },
+    "Aortic_Annulus_Enlargement": {
+      "0": 0,
+      "1": 1
+    },
+    "Valve_Repair": {
+      "0": 0,
+      "1": 1
+    },
+    "MVR": {
+      "0": 0,
+      "1": 1
+    },
+    "Mitral_Valve_Repair": {
+      "0": 0,
+      "1": 1
+    },
+    "TVR": {
+      "0": 0,
+      "1": 1
+    },
+    "Tricuspid_Valve_Repair": {
+      "0": 0,
+      "1": 1
+    }
+  },
+  "drop_first_dummy": true,
+  "final_encoded_columns": [
+    "Age",
+    "Height",
+    "Weight",
+    "BMI",
+    "Operation_Duration",
+    "Aortic_Clamp_Time_min",
+    "CPB_Time_min",
+    "Lowest_Nasopharyngeal_Temperature",
+    "Lowest_Bladder_Temperature",
+    "PRBC_U",
+    "FFP_ml",
+    "Platelets_ml",
+    "HbA1c",
+    "ALT",
+    "AST",
+    "CK",
+    "LDH",
+    "Total_Protein",
+    "Albumin",
+    "Globulin",
+    "Albumin_Globulin_Ratio",
+    "GGT",
+    "ALP",
+    "Total_Bilirubin",
+    "Direct_Bilirubin",
+    "Indirect_Bilirubin",
+    "Alpha_HBDH",
+    "Total_Bile_Acids",
+    "Urea",
+    "Creatinine_umol_L",
+    "Glucose",
+    "Uric_Acid",
+    "Potassium",
+    "Sodium",
+    "Chloride",
+    "Calcium",
+    "Phosphorus",
+    "Total_Cholesterol",
+    "Triglycerides",
+    "HDL_C",
+    "LDL_C",
+    "Apolipoprotein_A1",
+    "Apolipoprotein_B",
+    "Lipoprotein_a",
+    "Lp_PLA2",
+    "GFR",
+    "WBC",
+    "Lymphocyte_Percentage",
+    "Monocyte_Percentage",
+    "Neutrophil_Percentage",
+    "Eosinophil_Percentage",
+    "Basophil_Percentage",
+    "Lymphocyte_Count",
+    "Monocyte_Count",
+    "Neutrophil_Count",
+    "Basophil_Count",
+    "Eosinophil_Count",
+    "Hemoglobin",
+    "RBC",
+    "Hematocrit",
+    "MCV",
+    "MCH",
+    "MCHC",
+    "RDW",
+    "Platelet_Count",
+    "MPV",
+    "P_LCR",
+    "PDW",
+    "PCT",
+    "INR",
+    "PT_Activity_Percent",
+    "APTT",
+    "Fibrinogen",
+    "APTT_Ratio",
+    "TT",
+    "TT_Ratio",
+    "D_Dimer",
+    "PT",
+    "T3",
+    "T4",
+    "TSH",
+    "FT3",
+    "FT4",
+    "LVEF",
+    "LVESD",
+    "LVEDD",
+    "Aortic_Root_Diameter_mm",
+    "LAD",
+    "NLR",
+    "PLR",
+    "MLR",
+    "SII",
+    "PNI",
+    "TyG",
+    "TyG-BMI",
+    "ApoB/ApoA1",
+    "Gender",
+    "Smoking_History",
+    "Diabetes",
+    "Insulin_Use",
+    "Hypertension",
+    "Hyperlipidemia",
+    "Preop_Dialysis",
+    "Peripheral_Arterial_Disease",
+    "COPD",
+    "Carotid_Stenosis",
+    "Stroke_History",
+    "Myocardial_Infarction_History",
+    "Acute_Heart_Failure",
+    "NYHA_Class_2",
+    "NYHA_Class_3",
+    "NYHA_Class_4",
+    "Preop_Critical_State",
+    "Infective_Endocarditis",
+    "PCI_CABG_History",
+    "Valve_Surgery_History",
+    "Pericardial_Effusion",
+    "Aortic_Regurgitation",
+    "Aortic_Stenosis",
+    "Mitral_Regurgitation",
+    "Mitral_Stenosis",
+    "Tricuspid_Regurgitation",
+    "Tricuspid_Stenosis",
+    "Preop_Beta_Blocker",
+    "Preop_IV_Catecholamines",
+    "Preop_IV_Nitrates",
+    "Antiplatelet_Drugs",
+    "Anticoagulants",
+    "Surgical_Status",
+    "Median_Sternotomy",
+    "Second_Clamp",
+    "Second_CPB",
+    "IABP_ECMO",
+    "Intraoperative_Transfusion",
+    "AVR",
+    "Aortic_Annulus_Enlargement",
+    "Valve_Repair",
+    "MVR",
+    "Mitral_Valve_Repair",
+    "TVR",
+    "Tricuspid_Valve_Repair"
+  ]
+}
